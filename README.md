@@ -1,6 +1,5 @@
 # Q-Card
-Create professional digital business cards (VCF) in 30 seconds with QR codes. Fully client-side &amp; privacy-first
-İletişim bilgilerinizi ve sosyal medya linklerinizi saniyeler içinde dijital bir kartvizite (VCF) dönüştüren ve QR kod aracılığıyla paylaşmanızı sağlayan minimalist bir web uygulamasıdır.
+İletişim bilgilerinizi ve sosyal medya bağlantılarınızı 30 saniye içinde profesyonel bir dijital kartvizite (VCF) dönüştüren ve QR kod ile paylaşmanızı sağlayan minimalist bir web uygulamasıdır. Tamamen istemci taraflı (client-side) ve gizlilik odaklı çalışır.
 
 ## ✨ Özellikler
 - **Hızlı Üretim:** 30 saniye içinde paylaşılabilir bir kartvizit oluşturun.
